@@ -9,7 +9,7 @@
 
 Experience Warcraft like never before with the most advanced 2026 edition of our premium enhancement software. Unlock new gameplay dimensions with cutting-edge features designed for modern gaming.
 
-### ✨ Key Features
+### ✨ Key Features:
 - **Enhanced Gameplay Mechanics** - Revolutionize your gaming experience
 - **Advanced Interface Customization** - Complete control over UI elements
 - **Performance Optimization** - Maximum FPS and smooth gameplay
